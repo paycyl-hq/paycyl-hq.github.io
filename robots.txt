@@ -22,4 +22,6 @@ Allow: /
 User-agent: *
 Allow: /
 
+Sitemap: https://paycyl-hq.github.io/sitemap.xml
 Sitemap: https://paycyl-hq.github.io/pipplate-support/sitemap.xml
+Sitemap: https://paycyl-hq.github.io/tonvyn-support/sitemap.xml
